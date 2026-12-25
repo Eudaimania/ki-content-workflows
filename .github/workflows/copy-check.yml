@@ -1,0 +1,19 @@
+name: Copy-Check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  copy-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Prüfskript testen
+        run: python3 -m unittest discover -s pruefung
+
+      - name: Entwürfe in ausgang/ prüfen
+        run: |
+          set -o pipefail
+          python3 pruefung/check.py | tee -a "$GITHUB_STEP_SUMMARY"
