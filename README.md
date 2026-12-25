@@ -59,5 +59,3 @@ Mit `/skills` siehst du in Claude Code, ob beide Workflows geladen sind.
 - Zahlen, Kundenzitate und Steueraussagen erfindet der Workflow nicht. Fehlt etwas, steht im Text ein Platzhalter wie `[ZAHL FEHLT]`.
 - Google zeigt FAQ-Snippets seit 2023 nur noch für wenige Websites an. Die klare Frage-Antwort-Struktur kann trotzdem helfen, weil Suchmaschinen und KI-Systeme Inhalte so leichter zuordnen.
 - Der Check bewertet Regeln, die sich am Text prüfen lassen. Ob ein Text funktioniert, zeigen erst die Kanal-KPIs.
-
-Henning Taeger · Content & SEO · Berlin
