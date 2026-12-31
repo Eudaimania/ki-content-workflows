@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Welche Dateiformate erkennt Nordlicht im Anhang?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nordlicht erkennt PDF, JPG und PNG. Du kannst auch mehrere Anhänge in einer Mail weiterleiten."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Erkennt Nordlicht Rechnungen, die nur im Mail-Text stehen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein, das geht noch nicht. Der Beleg muss als Datei an der Mail hängen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kann ich alle Mails eines Lieferanten automatisch weiterleiten?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Du legst dafür in deinem Mailprogramm eine Weiterleitungsregel an, die alle Mails dieses Lieferanten an deine Nordlicht-Adresse schickt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "In welchen Tarifen kann ich Belege per E-Mail weiterleiten?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die Funktion gibt es in allen Tarifen."
+      }
+    }
+  ]
+}
