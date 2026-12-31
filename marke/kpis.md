@@ -2,30 +2,47 @@
 
 Zwei Arten von KPIs. Text-KPIs werden am Entwurf geprüft, bevor etwas veröffentlicht wird. Kanal-KPIs zeigen danach, ob ein Text funktioniert hat.
 
+**Alle Zahlen stehen in `grenzwerte.json`.** Das Skript liest sie von dort. Wer einen Wert ändern will, ändert ihn nur in dieser Datei.
+
 ## Text-KPIs (prüfbar am Entwurf)
 
 Was sich zählen lässt, prüft das Skript `pruefung/check.py`. Was Urteilsvermögen braucht, bewertet der Workflow `copy-check`.
 
 | Nr. | Regel | Gilt für | Prüft |
 | --- | --- | --- | --- |
-| T1 | Der Nutzen steht im ersten oder zweiten Satz | alle | KI |
-| T2 | Sätze haben im Schnitt höchstens 18 Wörter, kein Satz über 30 | alle | Skript |
+| T1 | Der Nutzen steht im ersten oder zweiten Satz | Blog, E-Mail, Changelog | KI |
+| T2 | Sätze bleiben im Schnitt und einzeln unter dem Grenzwert | alle | Skript |
 | T3 | Jeder Fachbegriff ist beim ersten Auftreten erklärt | Blog, E-Mail | KI |
 | T4 | Genau eine Handlungsaufforderung | LinkedIn, E-Mail | KI |
 | T5 | Keine Formulierung aus der No-Go-Liste in `formulierungen.md` | alle | Skript |
 | T6 | Jede Zahl und jede Steueraussage stammt aus dem Input oder ist markiert | alle | KI |
 | T7 | Durchgehend Du-Form | alle | Skript |
-| T8 | Titel höchstens 60 Zeichen, Meta-Description 140 bis 155 Zeichen | Blog | Skript |
-| T9 | Erste Zeile höchstens 150 Zeichen, damit sie vor „mehr anzeigen“ steht | LinkedIn | Skript |
-| T10 | Betreff höchstens 50 Zeichen | E-Mail | Skript |
+| T8 | Titel und Meta-Description haben die richtige Länge | Blog | Skript |
+| T9 | Die erste Zeile steht komplett vor „mehr anzeigen“ | LinkedIn | Skript |
+| T10 | Der Betreff ist kurz genug | E-Mail | Skript |
+| T11 | Keine KI-Muster und Gemeinplätze aus `ki-muster.md` | alle | Skript (Listen), KI (Muster) |
+| T12 | Keine Ketten aus sehr kurzen Sätzen | alle | Skript |
+
+## LinkedIn-Regeln
+
+LinkedIn-Posts dürfen mit einer Beobachtung, einer Frage oder einer Entscheidung anfangen. Deshalb gilt T1 hier nicht. Der Nutzen muss im Post vorkommen, die Stelle ist frei.
+
+| Nr. | Regel | Prüft |
+| --- | --- | --- |
+| L1 | Jeder Post gehört zu einem Absender aus `absender.md` | Skript |
+| L2 | Pro Post stehen mehrere Einstiege zur Auswahl | Skript |
+| L3 | Der Post beginnt mit einem dieser Einstiege | Skript |
+| L4 | Die Einstiege sind wirklich verschieden, nicht dreimal derselbe Gedanke | KI |
+| L5 | Die Stimme passt zum Absender und ist nicht austauschbar | KI |
+| L6 | Der Nutzen kommt im Post vor | KI |
 
 ## GEO-KPIs (Sichtbarkeit in KI-Antworten)
 
 | Nr. | Regel | Gilt für | Prüft |
 | --- | --- | --- | --- |
-| G1 | Abschnitt „Kurze Antwort“ mit 30 bis 60 Wörtern, der auch allein verständlich ist | Blog | Skript (Länge), KI (verständlich) |
-| G2 | Mindestens 3 Zwischenüberschriften als Fragen, die Leute wirklich stellen | Blog | Skript |
-| G3 | FAQ mit mindestens 3 Fragen und ein passendes `faq-schema.json` (FAQPage als JSON-LD) | Blog | Skript |
+| G1 | Abschnitt „Kurze Antwort“, der auch allein verständlich ist | Blog | Skript (Länge), KI (verständlich) |
+| G2 | Zwischenüberschriften als Fragen, die Leute wirklich stellen | Blog | Skript |
+| G3 | FAQ und ein passendes `faq-schema.json` (FAQPage als JSON-LD) | Blog | Skript |
 
 Längen und Formate aus `vorlagen/` (V-Regeln) und den Verzicht auf Gedankenstriche prüft das Skript ebenfalls.
 

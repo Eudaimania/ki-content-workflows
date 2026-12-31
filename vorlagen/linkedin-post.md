@@ -1,25 +1,48 @@
 # Vorlage LinkedIn-Post
 
-**Länge** 600 bis 1.200 Zeichen pro Variante
+Längen stehen in `marke/grenzwerte.json` unter `linkedin`.
 
-Immer zwei Varianten in einer Datei, eine sachlich, eine persönlicher aus Sicht der Gründerin. Das Prüfskript trennt sie an diesen Überschriften.
+Eine Datei, ein Post pro Absender aus `marke/absender.md`. Die Überschrift mit `##` ist wortgleich der Name des Absenders, daran erkennt das Prüfskript den Post.
 
 ```
-## Variante A
+## Unternehmensseite
 
-Erste Zeile mit einer Beobachtung oder Frage aus dem Alltag der Zielgruppe, höchstens 150 Zeichen
+### Einstiege
 
-2 bis 3 kurze Absätze mit einem einzigen Gedanken.
+1. Erster Einstieg
+2. Zweiter Einstieg
+3. Dritter Einstieg
+
+### Post
+
+Der empfohlene Einstieg, wortgleich aus der Liste.
+
+2 bis 3 Absätze mit einem einzigen Gedanken.
 
 Was neu ist, in einem Satz.
 
-Handlungsaufforderung und Hinweis, dass der Link im ersten Kommentar steht.
+Eine Handlungsaufforderung und der Hinweis, dass der Link im ersten Kommentar steht.
 
 #Hashtag #Hashtag
 
-## Variante B
+## Mara, Gründerin Produkt
 
 ...
 ```
 
-Höchstens 3 Hashtags am Ende. Emojis nur, wenn sie etwas ersetzen, nicht als Deko.
+## Einstiege
+
+Jeder Einstieg nutzt eine andere Art, damit es eine echte Auswahl ist.
+
+- **Situation** ein konkreter Moment aus dem Alltag der Zielgruppe
+- **Frage** eine, auf die Leute wirklich eine Antwort haben
+- **Entscheidung** warum etwas so gebaut oder weggelassen wurde
+- **Einwand** was jemand dagegen sagen könnte
+- **Detail** eine kleine, genaue Beobachtung aus dem Input
+
+Der Einstieg muss den Nutzen nicht nennen. Er muss aber zum Rest des Posts führen und darf nichts versprechen, was danach nicht kommt.
+
+## Außerdem
+
+- Jeder Post hat einen eigenen Gedanken. Drei Umformulierungen desselben Posts sind keine drei Posts.
+- Emojis nur, wenn sie etwas ersetzen, nicht als Deko.

@@ -1,0 +1,33 @@
+{
+  "alle": {
+    "satz_schnitt_max_woerter": 18,
+    "satz_max_woerter": 30,
+    "stakkato_satz_max_woerter": 4,
+    "stakkato_max_in_folge": 2
+  },
+  "blog": {
+    "woerter_min": 800,
+    "woerter_max": 1200,
+    "titel_max_zeichen": 60,
+    "meta_min_zeichen": 140,
+    "meta_max_zeichen": 155,
+    "kurze_antwort_min_woerter": 30,
+    "kurze_antwort_max_woerter": 60,
+    "fragen_min": 3,
+    "faq_min": 3
+  },
+  "linkedin": {
+    "post_min_zeichen": 600,
+    "post_max_zeichen": 1200,
+    "erste_zeile_max_zeichen": 150,
+    "einstiege_min": 3,
+    "hashtags_max": 3
+  },
+  "email": {
+    "woerter_max": 200,
+    "betreff_max_zeichen": 50,
+    "vorschau_min_zeichen": 40,
+    "vorschau_max_zeichen": 90,
+    "button_max_woerter": 4
+  }
+}

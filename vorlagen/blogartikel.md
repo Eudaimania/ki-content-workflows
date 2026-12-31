@@ -1,19 +1,19 @@
 # Vorlage Blogartikel
 
-**Länge** 800 bis 1.200 Wörter
+Längen stehen in `marke/grenzwerte.json` unter `blog`.
 
 Das Prüfskript erkennt die Teile an diesen Markierungen. Bitte genau so aufbauen.
 
 ```
-# Titel mit Haupt-Keyword, höchstens 60 Zeichen
+# Titel mit Haupt-Keyword
 
-**Meta-Description** Nutzen plus Keyword, 140 bis 155 Zeichen
+**Meta-Description** Nutzen plus Keyword
 
 Einstieg in 2 bis 3 Sätzen. Welches Problem hat eine kleine GmbH, und was ändert sich jetzt.
 
 ## Kurze Antwort
 
-Ein Absatz mit 30 bis 60 Wörtern, der die Hauptfrage beantwortet und auch allein verständlich ist.
+Ein Absatz, der die Hauptfrage beantwortet und auch allein verständlich ist.
 KI-Systeme zitieren oft genau solche Absätze.
 
 ## Erste Frage, die Leute wirklich suchen?

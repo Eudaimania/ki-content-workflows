@@ -44,6 +44,34 @@ class AllgemeineRegeln(unittest.TestCase):
         self.assertFalse(status(r, "T2 Satzlänge"))
 
 
+class KiMuster(unittest.TestCase):
+    REGEL = "T11 KI-Muster und Gemeinplätze"
+
+    def test_nicht_nur_sondern(self):
+        r = check.regeln_allgemein("Das spart nicht nur Zeit, sondern auch Nerven.")
+        self.assertFalse(status(r, self.REGEL))
+
+    def test_auslassung_gilt_nur_im_selben_satz(self):
+        r = check.regeln_allgemein("Das geht nicht nur am Rechner. Wir haben gewartet, sondern Belege aus.")
+        self.assertTrue(status(r, self.REGEL))
+
+    def test_gemeinplatz(self):
+        r = check.regeln_allgemein("So bleibt dir mehr Zeit für das Wesentliche.")
+        self.assertFalse(status(r, self.REGEL))
+
+    def test_normaler_text_ist_ok(self):
+        r = check.regeln_allgemein("Leite die Rechnung weiter, dann landet sie beim passenden Umsatz.")
+        self.assertTrue(status(r, self.REGEL))
+
+    def test_kurzsatz_kette(self):
+        r = check.regeln_allgemein("Weiterleiten. Fertig. Kaffee trinken.")
+        self.assertFalse(status(r, "T12 Kurzsatz-Ketten"))
+
+    def test_liste_ist_keine_kette(self):
+        r = check.regeln_allgemein("- PDF\n- JPG\n- PNG\n- Mehrere Anhänge")
+        self.assertTrue(status(r, "T12 Kurzsatz-Ketten"))
+
+
 class KanalRegeln(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
@@ -86,10 +114,33 @@ class KanalRegeln(unittest.TestCase):
         r = check.regeln_blog(self.blog(), self.ordner / "blogartikel.md")
         self.assertFalse(status(r, "G3 FAQ-Schema"))
 
+    def linkedin(self, name="Unternehmensseite", erste="Einstieg eins", einstiege=("Einstieg eins", "Einstieg zwei", "Einstieg drei")):
+        liste = "\n".join(f"{i}. {e}" for i, e in enumerate(einstiege, 1))
+        return f"## {name}\n\n### Einstiege\n\n{liste}\n\n### Post\n\n{erste}\n\n" + "Wort " * 130 + "\n\n#GmbH"
+
+    def test_linkedin_gueltig(self):
+        self.assertTrue(all(e["ok"] for e in check.regeln_linkedin(self.linkedin())))
+
+    def test_linkedin_unbekannter_absender(self):
+        r = check.regeln_linkedin(self.linkedin(name="Praktikant"))
+        self.assertFalse(status(r, "L1 Absender (Praktikant)"))
+
+    def test_linkedin_zu_wenige_einstiege(self):
+        r = check.regeln_linkedin(self.linkedin(einstiege=("Einstieg eins",)))
+        self.assertFalse(status(r, "L2 Einstiege (Unternehmensseite)"))
+
+    def test_linkedin_post_ohne_einstieg_aus_liste(self):
+        r = check.regeln_linkedin(self.linkedin(erste="Etwas anderes"))
+        self.assertFalse(status(r, "L3 Post nutzt einen Einstieg (Unternehmensseite)"))
+
     def test_linkedin_erste_zeile_zu_lang(self):
-        text = "## Variante A\n\n" + "a" * 160 + "\n\nRest des Posts."
-        r = check.regeln_linkedin(text)
-        self.assertFalse(status(r, "T9 Erste Zeile (Variante 1)"))
+        lang = "a" * 160
+        r = check.regeln_linkedin(self.linkedin(erste=lang, einstiege=(lang, "zwei", "drei")))
+        self.assertFalse(status(r, "T9 Erste Zeile (Unternehmensseite)"))
+
+    def test_button_zu_lang(self):
+        r = check.regeln_email("**Betreff** Neu\n**Button** Hier jetzt sofort die Adresse ansehen")
+        self.assertFalse(status(r, "V4 Button"))
 
     def test_betreff_zu_lang(self):
         text = "**Betreff** " + "b" * 60 + "\n**Vorschautext** " + "v" * 50 + "\n\nHallo.\n\nFragen? Antworte einfach auf diese Mail."

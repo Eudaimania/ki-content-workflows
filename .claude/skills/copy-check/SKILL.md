@@ -15,9 +15,9 @@ Die Datei oder die Dateien, die beim Aufruf genannt werden. Wurde nichts genannt
    ```
    python3 pruefung/check.py <dateien>
    ```
-   Übernimm seine Ergebnisse für T2, T5, T7 bis T10, G1 bis G3, die V-Regeln und die Gedankenstriche unverändert. Zähle nicht selbst nach, das Skript ist dafür zuverlässiger.
-2. Lies `marke/tone-of-voice.md`, `marke/kpis.md` und `marke/formulierungen.md`.
-3. Bewerte die Regeln, die in `kpis.md` mit „KI“ markiert sind: T1, T3, T4, T6 und bei G1, ob die kurze Antwort allein verständlich ist.
+   Übernimm seine Ergebnisse für T2, T5, T7 bis T12, L1 bis L3, G1 bis G3, die V-Regeln und die Gedankenstriche unverändert. Zähle nicht selbst nach, das Skript ist dafür zuverlässiger.
+2. Lies alle Dateien in `marke/`.
+3. Bewerte die Regeln, die in `kpis.md` mit „KI“ markiert sind: T1 (nicht bei LinkedIn), T3, T4, T6, die Muster aus `ki-muster.md` zu T11, bei LinkedIn L4 bis L6 und bei G1, ob die kurze Antwort allein verständlich ist.
 4. Prüfe den Ton gegen „So schreiben wir“ und „So nicht“ aus `tone-of-voice.md` und die festen Begriffe aus `formulierungen.md`.
 
 ## Ausgabe

@@ -1,14 +1,16 @@
 # KI-Content-Workflows
 
-Ein kleines Setup, mit dem ich Marketing-Content mit Claude Code produziere und prüfe. Aus einem Produkt-Update werden in einem Durchgang ein Blogartikel mit FAQ-Schema, zwei LinkedIn-Posts, eine Kunden-E-Mail und ein Changelog-Eintrag. Danach prüfen ein Skript und Claude jeden Entwurf gegen Tone of Voice, Text-KPIs, GEO-KPIs und feste Formulierungen. Bei jedem Push läuft der Check automatisch.
+Ein kleines Setup, mit dem ich Marketing-Content mit Claude Code produziere und prüfe. Aus einem Produkt-Update werden in einem Durchgang ein Blogartikel mit FAQ-Schema, LinkedIn-Posts für mehrere Absender, eine Kunden-E-Mail und ein Changelog-Eintrag. Danach prüfen ein Skript und Claude jeden Entwurf gegen Tone of Voice, Text-KPIs, GEO-KPIs und feste Formulierungen. Bei jedem Push läuft der Check automatisch.
 
 Die Marke ist erfunden („Nordlicht“, eine Back-Office-Software für kleine GmbHs). Das Prinzip stammt aus meiner Arbeit, wo ich ähnliche Setups mit Claude Projects nutze. Dieses Repo geht an drei Stellen weiter.
 
 ## Was es besser macht als ein reines Prompt-Setup
 
-- **Zählen macht ein Skript, urteilen macht die KI.** Sprachmodelle verzählen sich bei Zeichen und Wörtern. Deshalb prüft `pruefung/check.py` alles Zählbare, also Titel- und Betrefflängen, Satzlängen, Du-Form, No-Go-Wörter, Gedankenstriche und das FAQ-Schema. Claude bewertet nur, was Urteilsvermögen braucht, etwa ob der Nutzen vorne steht oder eine Zahl belegt ist.
+- **Zählen macht ein Skript, urteilen macht die KI.** Sprachmodelle verzählen sich bei Zeichen und Wörtern. Deshalb prüft `pruefung/check.py` alles Zählbare, also Titel- und Betrefflängen, Satzlängen, Du-Form, No-Go-Wörter, typische KI-Formulierungen, Gemeinplätze, Gedankenstriche und das FAQ-Schema. Claude bewertet nur, was Urteilsvermögen braucht, etwa ob der Nutzen vorne steht oder eine Zahl belegt ist.
 - **Der Check läuft von selbst.** Eine GitHub Action testet bei jedem Push das Prüfskript und prüft alle Entwürfe in `ausgang/`. Ein grüner Haken heißt, die zählbaren Regeln sind erfüllt.
 - **GEO ist eingebaut.** Jeder Blogartikel hat eine kurze, allein verständliche Antwort, Zwischenüberschriften als echte Fragen und eine FAQ mit passendem JSON-LD. Das Skript prüft, ob Schema und Artikel zusammenpassen.
+- **Jeder Absender hat eine eigene Stimme.** Unternehmensseite und Gründer bekommen eigene Posts mit mehreren Einstiegen zur Auswahl, nach Profilen in `marke/absender.md`.
+- **Grenzwerte stehen an einer Stelle.** Skript und Workflows lesen `marke/grenzwerte.json`. Wer eine Länge ändert, ändert sie nur dort.
 - **Regeln liegen versioniert im Repo.** Jede Änderung an Tone of Voice oder KPIs ist nachvollziehbar.
 - **Die KI schreibt den Entwurf, ein Mensch gibt frei.** Der Check schlägt Änderungen vor, umgeschrieben wird bewusst von Hand.
 
@@ -18,6 +20,9 @@ Die Marke ist erfunden („Nordlicht“, eine Back-Office-Software für kleine G
 CLAUDE.md                         Projektregeln, die Claude Code in jeder Sitzung liest
 marke/tone-of-voice.md            Wie die Marke klingt
 marke/kpis.md                     Text-, GEO- und Kanal-KPIs, jeweils mit „prüft Skript“ oder „prüft KI“
+marke/grenzwerte.json             Alle Längen und Zahlen, das Skript liest sie von hier
+marke/absender.md                 Stimmprofile für LinkedIn (Beispiele)
+marke/ki-muster.md                Verbotene KI-Muster und Gemeinplätze
 marke/formulierungen.md           Feste Begriffe, No-Gos, Aussagen mit Prüfpflicht
 vorlagen/                         Aufbau für Blogartikel, LinkedIn-Post, Kunden-E-Mail
 eingang/                          Inputs, z. B. Release-Notizen aus dem Produktteam
