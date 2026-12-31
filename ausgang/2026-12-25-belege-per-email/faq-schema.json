@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Welche Dateiformate kann ich an Nordlicht weiterleiten?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Du kannst Belege als PDF, JPG oder PNG im Anhang weiterleiten."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kann ich mehrere Belege in einer Mail schicken?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Eine Mail kann mehrere Anhänge enthalten."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was passiert, wenn kein passender Umsatz gefunden wird?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Der Beleg landet in „Offen“, und du bekommst eine Benachrichtigung."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Erkennt Nordlicht Rechnungen, die nur im Mail-Text stehen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein, das geht noch nicht. Die Rechnung muss als Anhang in der Mail sein."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "In welchen Tarifen kann ich Belege per E-Mail weiterleiten?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In allen Tarifen."
+      }
+    }
+  ]
+}
