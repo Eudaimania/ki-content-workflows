@@ -38,13 +38,13 @@ Bevor du weiterleitest, reicht deshalb ein Blick auf die Mail. Siehst du einen A
 
 Ja, mit einer Weiterleitungsregel. Das ist eine Einstellung in deinem Mailprogramm, die bestimmte Mails ohne dein Zutun an eine andere Adresse schickt. Diese Regeln funktionieren auch mit deiner Nordlicht-Adresse.
 
-Das passt gut zu Rechnungen, die regelmäßig vom selben Absender kommen. Denk an den Telefonanbieter, die Büromiete oder einen festen Lieferanten. Du legst einmal fest, dass alle Mails dieses Absenders an Nordlicht gehen. Ab dann musst du die einzelnen Rechnungen nicht mehr selbst weiterleiten.
+Das passt gut zu Rechnungen, die regelmäßig vom selben Absender kommen. Denk an den Telefonanbieter, den Internetanbieter oder einen festen Lieferanten. Du legst einmal fest, dass alle Mails dieses Absenders an Nordlicht gehen. Ab dann musst du die einzelnen Rechnungen nicht mehr selbst weiterleiten.
 
 Bei der Auswahl hilft eine einfache Frage: Schickt dieser Absender Rechnungen als Anhang? Wenn ja, ist er ein guter Kandidat für eine Regel. Schickt er die Beträge nur im Mail-Text, bringt die Regel nichts, weil Nordlicht diese Belege noch nicht erkennt.
 
 Wo du die Regel anlegst, hängt von deinem Mailprogramm ab. Such in den Einstellungen nach Begriffen wie „Regeln“, „Filter“ oder „Weiterleitung“. Fang am besten mit einem Lieferanten an und schau, ob seine Rechnungen in Nordlicht ankommen. Danach kannst du weitere ergänzen.
 
-## Was passiert, wenn kein passender Umsatz gefunden wird?
+## Was passiert, wenn keine passende Banktransaktion gefunden wird?
 
 Dann landet der Beleg in „Offen“. Das ist der Bereich in Nordlicht für Belege, zu denen noch keine Banktransaktion gefunden wurde. Du bekommst außerdem eine Benachrichtigung und weißt, dass du dir diesen Beleg ansehen solltest.
 

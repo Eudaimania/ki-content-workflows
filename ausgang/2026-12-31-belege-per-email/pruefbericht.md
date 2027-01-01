@@ -2,7 +2,16 @@
 
 Input: `eingang/release-beispiel.md`. Geprüft am 31.12.2026 mit `pruefung/check.py` und nach den mit „KI“ markierten Regeln.
 
-Die Texte wurden nach dem Check nicht geändert. Alle Vorschläge sind offen, ein Mensch entscheidet.
+Nach dem ersten Check hat Henning die Textvorschläge freigegeben. Danach wurden alle Texte neu geprüft, die Tabellen zeigen diesen Stand. Offen sind nur noch Fakten, die der Input nicht hergibt. Kein Text ist zur Veröffentlichung freigegeben.
+
+## Übernommene Änderungen
+
+- Changelog: ein Satz mit 24 Wörtern in zwei kürzere geteilt (T2)
+- LinkedIn, Unternehmensseite: Einstieg 2 ersetzt, er wiederholte Einstieg 1 (L4)
+- LinkedIn, Mara: Einstieg 3 ersetzt, er wiederholte Einstieg 1 (L4)
+- LinkedIn, Jonas: „Telefon, Miete, Software“ gestrichen, der Post beantwortete seine Frage selbst (T11)
+- Blog: „Umsatz“ in der vierten Frage durch „Banktransaktion“ ersetzt (T3)
+- Blog: Beispiel „Büromiete“ durch „Internetanbieter“ ersetzt
 
 ## blogartikel.md
 
@@ -22,12 +31,12 @@ Die Texte wurden nach dem Check nicht geändert. Alle Vorschläge sind offen, ei
 | G3 FAQ | Skript | erfüllt | 4 Fragen | keiner |
 | G3 FAQ-Schema | Skript | erfüllt | gültig, 4 Fragen passen zum Artikel | keiner |
 | T1 Nutzen zuerst | KI | erfüllt | „musst du nicht mehr einzeln in Nordlicht hochladen“, erster Satz | keiner |
-| T3 Fachbegriffe | KI | nicht erfüllt | Die vierte Frage und nur sie sagt „Umsatz“, sonst heißt es „Banktransaktion“ | „Was passiert, wenn keine passende Banktransaktion gefunden wird?“ |
+| T3 Fachbegriffe | KI | erfüllt | „Banktransaktion“ und „Weiterleitungsregel“ sind erklärt und einheitlich verwendet | keiner |
 | T6 Belegte Fakten | KI | nicht erfüllt | „JPG, zum Beispiel ein Foto von einem Kassenbon“ und der Absatz zu Papierbelegen. Der Input nennt nur das Format, nicht ob fotografierte Belege erkannt werden | Beim Produktteam klären, sonst beide Stellen streichen. Achtung, ohne sie fällt der Artikel unter die Mindestlänge |
 | T6 Belegte Fakten | KI | nicht erfüllt | „bevor sie bezahlt ist“ als Grund für „Offen“ ist aus dem Ablauf abgeleitet, steht nicht im Input | Beim Produktteam bestätigen lassen |
 | T11 KI-Muster | KI | erfüllt | keine Auffälligkeit | keiner |
 | G1 Kurze Antwort allein verständlich | KI | erfüllt | nennt Produkt, Ablauf und Formate | keiner |
-| Ton und feste Begriffe | KI | nicht erfüllt | „Büromiete“ als Beispiel für regelmäßige Rechnungen, dafür kommt oft keine monatliche Rechnung | durch „Internetanbieter“ ersetzen |
+| Ton und feste Begriffe | KI | erfüllt | keine Auffälligkeit | keiner |
 
 Offene Platzhalter und Prüfstellen:
 
@@ -41,10 +50,10 @@ Offene Platzhalter und Prüfstellen:
 
 | Regel | Geprüft von | Ergebnis | Fundstelle | Vorschlag |
 | --- | --- | --- | --- | --- |
-| T2 Satzlänge | Skript | erfüllt | Ø 12,3 Wörter, längster Satz 21 | keiner |
+| T2 Satzlänge | Skript | erfüllt | Ø 12,5 Wörter, längster Satz 21 | keiner |
 | T5 No-Gos | Skript | erfüllt | keine | keiner |
 | T11 KI-Muster und Gemeinplätze | Skript | erfüllt | keine | keiner |
-| T12 Kurzsatz-Ketten | Skript | erfüllt | längste Kette 1 | keiner |
+| T12 Kurzsatz-Ketten | Skript | erfüllt | längste Kette 0 | keiner |
 | T7 Du-Form | Skript | erfüllt | durchgehend Du | keiner |
 | Gedankenstriche | Skript | erfüllt | keine | keiner |
 | L1 Absender (Unternehmensseite) | Skript | erfüllt | bekannt | keiner |
@@ -63,13 +72,13 @@ Offene Platzhalter und Prüfstellen:
 | L2 Einstiege (Jonas, Gründer Vertrieb) | Skript | erfüllt | 3 (mindestens 3) | keiner |
 | L3 Post nutzt einen Einstieg (Jonas, Gründer Vertrieb) | Skript | erfüllt | ja | keiner |
 | T9 Erste Zeile (Jonas, Gründer Vertrieb) | Skript | erfüllt | 68 Zeichen, 0 zu lang (höchstens 150) | keiner |
-| V1 Länge (Jonas, Gründer Vertrieb) | Skript | erfüllt | 813 Zeichen (Ziel 600 bis 1200) | keiner |
+| V1 Länge (Jonas, Gründer Vertrieb) | Skript | erfüllt | 787 Zeichen (Ziel 600 bis 1200) | keiner |
 | V2 Hashtags (Jonas, Gründer Vertrieb) | Skript | erfüllt | 2 (höchstens 3) | keiner |
 | T4 Eine Handlungsaufforderung | KI | erfüllt | je Post eine, alle führen zum Link im ersten Kommentar | keiner |
 | T6 Belegte Fakten | KI | nicht erfüllt | Mara: „weil die Rechnung noch gar nicht bezahlt ist“, abgeleitet wie im Blog | Beim Produktteam bestätigen lassen |
-| T11 KI-Muster | KI | nicht erfüllt | Jonas: Der Post beginnt mit einer Frage und beantwortet sie zwei Sätze später selbst („Telefon, Miete, Software“) | Diese Aufzählung streichen, damit die Leute selbst antworten |
-| L4 Einstiege verschieden (Unternehmensseite) | KI | nicht erfüllt | Einstieg 1 und 2 sind derselbe Gedanke, Rechnung im Postfach und nicht in der Buchhaltung | Einstieg 2 ersetzen: „Eine Mail, vier Rechnungen im Anhang: Auch das kannst du an Nordlicht weiterleiten.“ |
-| L4 Einstiege verschieden (Mara, Gründerin Produkt) | KI | nicht erfüllt | Einstieg 1 und 3 sind derselbe Gedanke, es findet sich keine passende Zahlung | Einstieg 3 ersetzen: „Warum bekommst du eine Mail-Adresse von uns, wenn du Belege doch schon hochladen kannst?“ |
+| T11 KI-Muster | KI | erfüllt | keine Auffälligkeit | keiner |
+| L4 Einstiege verschieden (Unternehmensseite) | KI | erfüllt | Situation, mehrere Anhänge, Dateiformate | keiner |
+| L4 Einstiege verschieden (Mara, Gründerin Produkt) | KI | erfüllt | kein Treffer, fehlender Anhang, Sinn der eigenen Adresse | keiner |
 | L4 Einstiege verschieden (Jonas, Gründer Vertrieb) | KI | erfüllt | Einwand, Frage und Situation | keiner |
 | L5 Stimme | KI | erfüllt | Unternehmensseite erklärt, Mara spricht über Grenzen, Jonas fragt knapp | Jonas: „pünktlicher als mancher Handwerker“ prüfen, Handwerksbetriebe können selbst Kunden sein |
 | L6 Nutzen kommt vor | KI | erfüllt | in allen drei Posts | keiner |
@@ -110,7 +119,7 @@ Offene Platzhalter und Prüfstellen:
 
 | Regel | Geprüft von | Ergebnis | Fundstelle | Vorschlag |
 | --- | --- | --- | --- | --- |
-| T2 Satzlänge | Skript | nicht erfüllt | Ø 24,0 Wörter, längster Satz 24 | „Neu ab [STARTDATUM FEHLT]: Leite Belege als PDF, JPG oder PNG per E-Mail weiter. Nordlicht ordnet sie der passenden Banktransaktion zu.“ |
+| T2 Satzlänge | Skript | erfüllt | Ø 10,5 Wörter, längster Satz 14 | keiner |
 | T5 No-Gos | Skript | erfüllt | keine | keiner |
 | T11 KI-Muster und Gemeinplätze | Skript | erfüllt | keine | keiner |
 | T12 Kurzsatz-Ketten | Skript | erfüllt | längste Kette 0 | keiner |

@@ -3,7 +3,7 @@
 ### Einstiege
 
 1. Die Rechnung vom Telefonanbieter liegt im Postfach, der Beleg fehlt in der Buchhaltung.
-2. Wie viele Rechnungen liegen gerade in deinem Postfach und noch nicht in der Buchhaltung?
+2. Eine Mail, vier Rechnungen im Anhang: Auch das kannst du an Nordlicht weiterleiten.
 3. PDF, JPG oder PNG: In diesen drei Formaten kannst du uns Belege ab jetzt einfach mailen.
 
 ### Post
@@ -28,7 +28,7 @@ Lies im Artikel, wie du die erste Rechnung weiterleitest. Der Link steht im erst
 
 1. Am meisten beschäftigt mich an unserer neuen Funktion der Fall, in dem sie nichts findet.
 2. Steht die Rechnung nur im Text der Mail, kann Nordlicht sie noch nicht lesen, und das nervt mich selbst.
-3. Was soll eine Software tun, wenn sie zu einem Beleg keine passende Zahlung findet?
+3. Warum bekommst du eine Mail-Adresse von uns, wenn du Belege doch schon hochladen kannst?
 
 ### Post
 
@@ -58,7 +58,7 @@ Schau dir im Artikel an, was schon geht und was noch nicht. Den Link habe ich in
 
 Welcher Lieferant schickt dir jeden Monat zuverlässig eine Rechnung?
 
-Bei den meisten kleinen GmbHs dürften da schnell ein paar Namen zusammenkommen. Telefon, Miete, Software. Die Rechnungen kommen pünktlicher als mancher Handwerker.
+Bei den meisten kleinen GmbHs dürften da schnell ein paar Namen zusammenkommen. Die Rechnungen kommen pünktlicher als mancher Handwerker.
 
 Für diese Absender lohnt sich eine Regel im Mailprogramm. Du stellst einmal ein, dass alle Mails von Lieferant X an deine Nordlicht-Adresse gehen. Um die Rechnungen im Anhang kümmert sich dann Nordlicht und sucht die passende Banktransaktion dazu.
 
